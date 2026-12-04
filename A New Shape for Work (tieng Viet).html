@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Một hình hài mới cho công việc (A New Shape for Work) – Bản dịch tiếng Việt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--text:#191918;--muted:#6b6b6a;--line:#e8e7e4;--bg:#fff;--soft:#f7f6f3;--accent:#0b6bcb;--red:#e03e3e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.hero{text-align:center;padding:72px 24px 48px;border-bottom:1px solid var(--line)}
+.hero img{width:120px;height:auto;margin-bottom:24px}
+.hero .kicker{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-family:"Lyon Text",Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(40px,7vw,76px);line-height:1.05;letter-spacing:-.02em;margin:12px auto 16px;max-width:900px}
+.hero .sub{color:var(--muted);font-size:16px}
+.layout{display:grid;grid-template-columns:280px minmax(0,700px);gap:64px;justify-content:center;padding:48px 24px 96px}
+nav.side{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow:auto;font-size:14px;line-height:1.4;padding-right:8px}
+nav.side .nav-title{font-weight:600;margin-bottom:12px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.toc,.toc ol{list-style:none;margin:0;padding:0}
+.toc ol{margin:4px 0 12px 22px}
+.toc a{color:var(--muted);text-decoration:none;display:flex;gap:8px;padding:3px 0}
+.toc a:hover,.toc a.active{color:var(--text)}
+.toc-ch>a{color:var(--text);font-weight:600}
+.toc-n{min-width:24px;color:#a5a4a1;font-variant-numeric:tabular-nums}
+.chapter{margin-bottom:96px}
+.ch-head{border-top:2px solid var(--text);padding-top:20px;margin-bottom:32px}
+.ch-num{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+.ch-head h1{font-family:"Lyon Text",Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,48px);line-height:1.1;letter-spacing:-.015em;margin:8px 0 0}
+section{margin-top:48px}
+h2{font-size:26px;line-height:1.25;letter-spacing:-.01em;margin:0 0 16px;display:flex;gap:14px;align-items:baseline}
+.sec-num{font-size:16px;color:#a5a4a1;font-weight:500;font-variant-numeric:tabular-nums}
+p{margin:0 0 1.1em}
+ul,ol{padding-left:1.3em;margin:0 0 1.2em}
+li{margin:.35em 0}
+strong{font-weight:600}
+a{color:var(--accent)}
+blockquote{margin:1.5em 0;padding:0 0 0 20px;border-left:3px solid var(--text);color:var(--text)}
+blockquote.pull{border:none;padding:8px 0;margin:2em 0;font-family:"Lyon Text",Georgia,serif;font-size:26px;line-height:1.35;font-style:italic}
+blockquote p{margin:0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:1.5em 0;display:block;overflow-x:auto}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-weight:600}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:var(--soft)}
+figcaption{font-size:14px;color:var(--muted);font-style:italic;margin-top:8px;line-height:1.45}
+section>figure,.chapter>figure{margin:2em 0}
+.figgroup{margin:2.2em 0}
+.figtitle{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+sup.fnref{font-size:12px;line-height:0;margin-left:2px}
+sup.fnref a{text-decoration:none;background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--text)}
+aside.footnotes{margin:2em 0 0;padding:18px 20px;background:var(--soft);border-radius:10px;font-size:15px;line-height:1.55}
+.fn-head{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
+aside.footnotes ol{margin:0;padding-left:1.4em}
+aside.footnotes .back{text-decoration:none;margin-left:4px}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;padding:32px 24px 48px}
+.menu-btn{display:none}
+@media (max-width:1000px){
+ body{font-size:17px}
+ .layout{grid-template-columns:minmax(0,1fr);gap:0;padding:24px 20px 64px}
+ nav.side{position:fixed;inset:0 0 0 auto;width:min(86vw,340px);max-height:none;background:#fff;z-index:20;padding:64px 20px 24px;box-shadow:-8px 0 24px rgba(0,0,0,.08);transform:translateX(105%);transition:transform .25s}
+ nav.side.open{transform:none}
+ .menu-btn{display:block;position:fixed;right:16px;bottom:16px;z-index:30;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:600 14px Inter,system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+ h2{font-size:22px}
+ blockquote.pull{font-size:22px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="https://www.notion.com/front-static/pages/a-new-shape-for-work/surprise-box.svg" alt="">
+<div class="kicker">Notion Labs, Inc · San Francisco, CA / New York, NY</div>
+<h1>Một hình hài mới cho công việc</h1>
+<div class="sub"><em>A New Shape for Work</em> — bản dịch tiếng Việt · <a href="https://www.notion.com/a-new-shape-for-work">Đọc bản gốc</a></div>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Mục lục"><div class="nav-title">Mục lục</div><ol class="toc"><li class="toc-ch"><a href="#intro"><span class="toc-n">1</span>Lời mở đầu</a><ol><li><a href="#what-is-the-new-shape-for-work"><span class="toc-n">1.1</span>A New Shape for Work là gì?</a></li></ol></li><li class="toc-ch"><a href="#without-context"><span class="toc-n">2</span>Điều gì xảy ra khi không có hệ thống ngữ cảnh</a><ol><li><a href="#just-chatting"><span class="toc-n">2.1</span>Chỉ là trò chuyện</a></li><li><a href="#out-of-context"><span class="toc-n">2.2</span>Thiếu ngữ cảnh</a></li><li><a href="#off-script"><span class="toc-n">2.3</span>Ra khỏi kịch bản</a></li><li><a href="#works-on-my-machine"><span class="toc-n">2.4</span>&quot;Máy tôi chạy được mà&quot;</a></li><li><a href="#from-chats-to-systems"><span class="toc-n">2.5</span>Từ cuộc chat đến hệ thống</a></li><li><a href="#configuration-tax"><span class="toc-n">2.6</span>Đừng trả &quot;thuế cấu hình&quot;</a></li><li><a href="#one-model-provider"><span class="toc-n">2.7</span>Đừng tự trói mình vào một nhà cung cấp mô hình</a></li><li><a href="#jagged-frontier"><span class="toc-n">2.8</span>Một biên giới lởm chởm (theo nhiều nghĩa)</a></li></ol></li><li class="toc-ch"><a href="#context-system"><span class="toc-n">3</span>Giới thiệu hệ thống ngữ cảnh</a><ol><li><a href="#what-is-a-context-system"><span class="toc-n">3.1</span>Hệ thống ngữ cảnh là gì?</a></li><li><a href="#why-not-roll-your-own"><span class="toc-n">3.2</span>Sao không tự làm lấy?</a></li><li><a href="#structured-object-storage"><span class="toc-n">3.3</span>Lưu trữ đối tượng có cấu trúc</a></li><li><a href="#ontology"><span class="toc-n">3.4</span>Ontology</a></li><li><a href="#fractal-structure"><span class="toc-n">3.5</span>Cấu trúc phân dạng (fractal)</a></li><li><a href="#syncs"><span class="toc-n">3.6</span>Đồng bộ (Syncs)</a></li><li><a href="#meetings"><span class="toc-n">3.7</span>Cuộc họp</a></li><li><a href="#permissions"><span class="toc-n">3.8</span>Phân quyền</a></li><li><a href="#editing-and-collaboration"><span class="toc-n">3.9</span>Trải nghiệm chỉnh sửa và cộng tác</a></li><li><a href="#validation"><span class="toc-n">3.10</span>Kiểm tra tính hợp lệ</a></li><li><a href="#curing-context-rot"><span class="toc-n">3.11</span>Chữa &quot;ngữ cảnh mục rữa&quot;</a></li></ol></li><li class="toc-ch"><a href="#factories"><span class="toc-n">4</span>Nhà máy</a><ol><li><a href="#what-is-a-factory"><span class="toc-n">4.1</span>Nhà máy là gì?</a></li><li><a href="#why-factories-matter"><span class="toc-n">4.2</span>Vì sao nhà máy quan trọng</a></li><li><a href="#what-about-skills"><span class="toc-n">4.3</span>Còn skill thì sao?</a></li><li><a href="#what-a-factory-is-not"><span class="toc-n">4.4</span>Nhà máy không phải là gì</a></li><li><a href="#economies-of-scale"><span class="toc-n">4.5</span>Lợi thế kinh tế theo quy mô</a></li><li><a href="#the-simplest-possible-factory"><span class="toc-n">4.6</span>Nhà máy đơn giản nhất có thể</a></li></ol></li><li class="toc-ch"><a href="#four-steps"><span class="toc-n">5</span>Bốn bước xây dựng một nhà máy</a><ol><li><a href="#notice"><span class="toc-n">5.1</span>Nhận diện</a></li><li><a href="#plan"><span class="toc-n">5.2</span>Lập kế hoạch</a></li><li><a href="#run"><span class="toc-n">5.3</span>Vận hành</a></li><li><a href="#improve"><span class="toc-n">5.4</span>Cải tiến</a></li></ol></li><li class="toc-ch"><a href="#conclusion"><span class="toc-n">6</span>Lời kết</a><ol><li><a href="#the-shape-that-never-changes"><span class="toc-n">6.1</span>Hình hài không bao giờ thay đổi</a></li></ol></li></ol></nav>
+<main>
+<div class="chapter" id="intro"><header class="ch-head"><div class="ch-num">Chương 1</div><h1>Lời mở đầu</h1></header>
+<p>Bạn sắp học được một cách làm việc tốt hơn.</p>
+<p>Đó là cách để tiến nhanh hơn, vui hơn, sáng tạo hơn và cùng nhau chiến thắng như một đội. Nó loại bỏ lực cản và những việc vặt vô ích, để bạn tập trung vào những việc chỉ bạn mới làm được.</p>
+<p>Mục tiêu của chúng tôi là biến Notion thành công cụ hoàn hảo cho cách làm việc này, nhưng ý tưởng này lớn hơn bản thân Notion. Đó là một chiến lược mà bất kỳ đội nhóm nào cũng có thể dùng để tăng tốc, vì nó giải quyết thách thức cốt lõi mà chúng tôi đã giúp hàng nghìn đội nhóm đối mặt và vượt qua.</p>
+<p>Với nhiều đội nhóm, AI có ích, nhưng chưa thay đổi căn bản cách họ vận hành. Sự khác biệt chỉ ở mức nhỏ. Đây là cuốn cẩm nang cho bất kỳ ai muốn thay đổi điều đó cho đội của mình.</p>
+<p>Gốc rễ vấn đề rất rõ: khi AI được dùng mà không có chiến lược hiệu quả, nó mang lại đòn bẩy ít đến bất ngờ. Giống như gắn động cơ trợ lực cho một chiếc xe đạp chỉ có một líp — bàn đạp quay cuồng, nhưng về căn bản chẳng có gì thay đổi. Đòn bẩy lớn hơn cho phép bạn lên một tầng cao hơn, làm việc <em>trên</em> hệ thống thay vì làm việc <em>trong</em> hệ thống.</p>
+<div class="figgroup"><div class="figtitle">Trước / Sau</div><div class="pair"><figure><img src="https://images.ctfassets.net/spoqsaf9291f/16wMlHiozm0JuHoKK9sIwu/b95c6db6dff131e81d5b56cf98a76a2b/before.jpg?w=1600&q=70&fm=webp" alt="Trước: thông tin rải rác, mỗi người tự làm lại từ đầu, agent rối vì tài liệu cũ, chat dùng một lần, thành tích riêng lẻ" loading="lazy"><figcaption>Trước: thông tin rải rác, mỗi người tự làm lại từ đầu, agent rối vì tài liệu cũ, chat dùng một lần, thành tích riêng lẻ</figcaption></figure><figure><img src="https://images.ctfassets.net/spoqsaf9291f/5xQnBcPkUuFPdAtbT582YW/ed38597ff063665422a66ea47f2c1094/after.jpg?w=1600&q=70&fm=webp" alt="Sau: mọi thứ tự động được sắp xếp, hệ thống dùng chung, ngữ cảnh sạch cho agent, quy trình tự động, bánh đà cộng dồn" loading="lazy"><figcaption>Sau: mọi thứ tự động được sắp xếp, hệ thống dùng chung, ngữ cảnh sạch cho agent, quy trình tự động, bánh đà cộng dồn</figcaption></figure></div></div>
+<p>Vậy làm thế nào để đạt được điều đó?</p>
+<section id="what-is-the-new-shape-for-work"><h2><span class="sec-num">1.1</span>A New Shape for Work là gì?</h2>
+<p>Đây là triết lý cốt lõi của <em>A New Shape for Work</em>:</p>
+<p>Con người phát triển khi được làm công việc sáng tạo mà mình yêu thích, và chỉ mình mới làm được. Mọi thứ khác đều có thể, nên, và rồi sẽ được tự động hóa. Câu hỏi là: bằng cách nào?</p>
+<p>AI trao cho cá nhân sức mạnh đáng kinh ngạc, nhưng lời hứa lớn hơn là để <em>cả đội</em> có được sức mạnh đó. Con đường đạt tới điều này gồm hai phần.</p>
+<p>Thứ nhất, tạo một hệ thống ngữ cảnh (context system) dùng chung để cả đội và các agent của họ cùng làm việc. Thứ hai, tạo các hệ thống AI dùng chung (đôi khi gọi là "nhà máy" – factory)<sup class="fnref" data-fn='Điều này mở ra phép màu…'><a id="ref1" href="#fn1">1</a></sup> mà một nhóm nhỏ người chịu trách nhiệm, còn mọi người khác đều được hưởng lợi.</p>
+<p>Nghe có vẻ phức tạp, nhưng phiên bản đơn giản nhất chẳng qua chỉ là một danh sách việc cần làm dùng chung giữa một agent và đội của bạn<sup class="fnref" data-fn='Agent đơn giản nhất…'><a id="ref2" href="#fn2">2</a></sup>. Chỉ mất vài phút để thiết lập, nhưng có thể mở rộng để xử lý những nhiệm vụ phức tạp gần như vô hạn.</p>
+<blockquote class="pull">
+<p><em>A New Shape for Work</em> hiệu quả vì nó được xây trên những chân lý đơn giản, logic, mà nhìn lại thì thấy hiển nhiên.</p>
+</blockquote>
+<p>Khi một bộ phận trong đội áp dụng <em>A New Shape for Work</em>, phần còn lại sẽ nhanh chóng làm theo mà không cần thuyết phục hay "quản trị thay đổi". Phương pháp này giả định AI đã được áp dụng rộng rãi, nhưng không bắt buộc dùng nhà cung cấp mô hình, công cụ hay ứng dụng cụ thể nào.</p>
+<p>Cái hay của phương pháp này là bạn không cần thay đổi mọi thứ chỉ sau một đêm. Hãy bắt đầu với một quy trình, hoặc một đội. Xem nó có hợp với bạn không. Rồi đi tiếp từ đó.</p>
+<p>Bắt đầu nhé?</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn1" value="1"><strong>Điều này mở ra phép màu…</strong> Chuyên môn hóa và trao đổi được xem là nền tảng của sự thịnh vượng: mỗi người làm điều mình giỏi nhất, rồi trao đổi thành quả với nhau. Nhà máy AI áp dụng đúng nguyên lý đó cho đội nhóm. <a href="#ref1" class="back" aria-label="Quay lại">↩</a></li>
+<li id="fn2" value="2"><strong>Agent đơn giản nhất…</strong> Một agent cơ bản có thể chỉ là chatbot có công cụ, như tìm kiếm web hoặc ghi trang vào Notion. Agent nâng cao hơn tự chạy khi có sự kiện xảy ra. <a href="#ref2" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+</div>
+<div class="chapter" id="without-context"><header class="ch-head"><div class="ch-num">Chương 2</div><h1>Điều gì xảy ra khi không có hệ thống ngữ cảnh</h1></header>
+<p>Nghe có quen không?</p>
+<ul>
+<li>Bạn đã nghe (hoặc có thể đã trải nghiệm) những điều tuyệt vời AI làm được với code, nhưng chưa thấy tác động nào gần bằng như vậy ở hầu hết các loại công việc khác.</li>
+<li>Một vài đồng đội bứt phá vượt xa nhờ AI, nhưng cách làm của họ không lan ra cả đội như bạn kỳ vọng.</li>
+<li>AI của bạn gặp quá nhiều khó khăn khi tìm thông tin, đến mức bạn ngần ngại hỏi nó những câu mà (ít nhất về lý thuyết) nó phải trả lời được. Bạn có cảm giác thông tin quá lộn xộn, nằm rải rác ở quá nhiều hệ thống, hoặc bị khóa trong các công cụ cũ không hoạt động tốt với agent.</li>
+<li>Bạn liên tục phải cập nhật tình hình cho agent và cung cấp thông tin nền vì nó thiếu ngữ cảnh quan trọng; nó không thể tự "theo kịp" như một đồng đội.</li>
+<li>Trong đội có rất nhiều cách dùng chatbot kiểu một lần, thỉnh thoảng có bản demo hào nhoáng, nhưng không có nhiều tự động hóa đáng tin cậy, có hệ thống cho các quy trình và chức năng kinh doanh như bạn muốn. Bạn thấy nhiều chuyển động, nhưng không nhiều tiến bộ bền vững.</li>
+<li>Bạn ngại để agent chỉnh sửa, trừ khi trên thứ tương đương một tờ giấy nháp kỹ thuật số, vì các hệ thống thật mà đội đang dùng không có cách tốt để xem trước hay kiểm tra lại thay đổi.</li>
+<li>Bạn nghĩ có hàng trăm (có khi hàng nghìn?) agent do các cá nhân tự xây trong công ty. Bạn không biết chúng có quyền truy cập những gì, gây ra rủi ro gì, hay chi phí có xứng đáng không.</li>
+</ul>
+<p>Những điều này có vẻ là các vấn đề riêng biệt, nhưng thực tế chúng đều chỉ về một nguyên nhân duy nhất: thiếu <em>hệ thống ngữ cảnh</em>. Hệ thống ngữ cảnh là thứ cho phép các agent của đội cùng nhau học hỏi theo thời gian.</p>
+<section id="just-chatting"><h2><span class="sec-num">2.1</span>Chỉ là trò chuyện</h2>
+<p>Nhiều đội vẫn dùng AI chat theo kiểu tách biệt, hời hợt. Từng nhân viên có thể kết nối email, lịch và tài liệu với AI của mình, nhưng chỉ để dùng cá nhân.</p>
+<p>Dùng AI như vậy giống như dùng máy tính không có ổ cứng, hay ứng dụng web không có cơ sở dữ liệu: bạn đưa đầu vào, nó trả kết quả, nhưng không có gì được lưu lại một cách bền vững, có tổ chức — nên giá trị không thể tích lũy hay cộng dồn theo thời gian. Về bản chất, AI lúc đó không có trạng thái (stateless) và chỉ chơi đơn.</p>
+<p>Khi bạn kết nối agent với một không gian chung trung tâm để lưu và tìm thông tin (một lần nữa, thứ chúng tôi gọi là <em>hệ thống ngữ cảnh</em>), thì kiến thức được tích lũy, cộng tác phát triển, và tính hữu ích của hệ thống bắt đầu cộng dồn:</p>
+<ul>
+<li>Agent của mọi người đọc từ và ghi vào cùng một nơi. Toàn bộ bộ nhớ và ngữ cảnh được ghi lại và chuyển đến đúng vị trí trong hệ thống ngữ cảnh.</li>
+<li>Agent có thể hoàn thành những mục tiêu tham vọng hơn, vì chúng có một nơi có tổ chức để lưu kiến thức thực tiễn.</li>
+<li>Cộng tác trở nên trôi chảy hơn; agent của người này có thể hưởng lợi từ kiến thức mà agent của đồng đội đã giúp ghi lại, và tiếp tục từ chỗ nó dừng.</li>
+<li>Công việc lặp lại có thể trở thành một quy trình đáng tin cậy thay vì một cuộc trò chuyện dùng một lần.</li>
+<li>Hệ thống lớn hơn bất kỳ đồng đội hay agent riêng lẻ nào.</li>
+</ul>
+</section>
+<section id="out-of-context"><h2><span class="sec-num">2.2</span>Thiếu ngữ cảnh</h2>
+<p>Khi được dùng theo cách này, hệ thống và các agent sử dụng nó trở thành thứ gì đó giống như hệ thần kinh trung ương cho thông tin của tổ chức. Có người gọi nó là "bộ não công ty". Chúng tôi gọi nó là "hệ thống ngữ cảnh". Nó hoạt động tốt với agent cá nhân<sup class="fnref" data-fn='Agent cá nhân nghĩa là…'><a id="ref3" href="#fn3">3</a></sup>, và càng giá trị hơn khi bạn xây nhà máy trên nền nó.</p>
+<p>Cấu trúc này là một trong những tài sản trí tuệ giá trị nhất mà một tổ chức hiện đại có thể sở hữu, vì nó quyết định giới hạn những gì agent có thể làm trong công ty đó. Một LLM có giải được những bài toán trăm năm tuổi hay không cũng chẳng quan trọng — nếu nó không có đúng ngữ cảnh về công ty bạn, nó cũng chẳng hữu ích hơn cái máy tính bỏ túi là mấy.<sup class="fnref" data-fn='Steam, Steel, and Infinite Minds'><a id="ref4" href="#fn4">4</a></sup></p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn3" value="3"><strong>Agent cá nhân nghĩa là…</strong> Agent cá nhân phục vụ một người dùng, như ChatGPT hay Claude. Thuật ngữ này dùng để phân biệt với agent dùng chung của cả đội, tức nhà máy. <a href="#ref3" class="back" aria-label="Quay lại">↩</a></li>
+<li id="fn4" value="4"><strong>Steam, Steel, and Infinite Minds</strong> Bài luận của CEO Notion lập luận rằng mỗi thời đại có một &quot;vật liệu kỳ diệu&quot; riêng (hơi nước, thép…), và với các đội nhóm ngày nay, đó là AI. <a href="#ref4" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="off-script"><h2><span class="sec-num">2.3</span>Ra khỏi kịch bản</h2>
+<p>Cách hầu hết mọi người bắt đầu dùng AI là mở một cuộc chat mới, yêu cầu agent làm gì đó, rồi tiếp tục làm trong chính cuộc chat đó cho đến khi xong việc hoặc bỏ cuộc. Với một số loại công việc — nhất là khi bạn muốn tham gia từng bước — cách này rất tốt.</p>
+<p>Nhưng bạn có thể làm gì nếu muốn agent tự tạo ra sản phẩm phức tạp, có giá trị mà không cần bạn liên tục can thiệp? Và làm sao để nó thực hiện cùng một loại nhiệm vụ một cách nhất quán qua hàng trăm, hàng nghìn, có khi hàng triệu lần chạy?</p>
+<p>Để làm vậy, có lẽ bạn cần một mô hình tư duy mới. Đừng coi agent là trợ lý: hãy coi nó là một chương trình máy tính, chỉ có điều nó thực thi các chỉ dẫn viết bằng ngôn ngữ tự nhiên thay vì bằng code. Trong giới AI, các chỉ dẫn này được gọi là "skill".</p>
+<p>Khi bạn đưa cho agent một bộ chỉ dẫn chi tiết và đúng công cụ cho một công việc cụ thể, nó có thể làm được nhiều hơn gấp nghìn lần so với khi chỉ nhận những chỉ thị mơ hồ và phải tự mày mò phần còn lại.</p>
+<p>Khi bắt đầu nghĩ theo cách này, bạn đang tạo điều kiện để agent thành công đáng tin cậy hơn nhiều ở các nhiệm vụ phức tạp. Các hệ thống bạn xây giá trị hơn nhiều so với một luồng chat chóng qua — vì hai lý do. Thứ nhất, skill giúp agent xử lý các nhiệm vụ tham vọng hơn với khối lượng lớn hơn. Thứ hai, skill có thể cộng dồn; chúng tích lũy bài học và hiệu quả hơn theo thời gian.</p>
+<p>Điều tuyệt vời ở skill là chúng đơn giản — chỉ là một file markdown chứa chỉ dẫn bằng chữ (và có thể kèm vài tài nguyên liên quan). Ví dụ, bạn có thể có skill "tạo slide" đi kèm file template, hoặc một script hỗ trợ chuyển slide sang các định dạng khác nhau.</p>
+</section>
+<section id="works-on-my-machine"><h2><span class="sec-num">2.4</span>&quot;Máy tôi chạy được mà&quot;</h2>
+<p>Tuy vậy, skill cũng có hạn chế. Hãy tưởng tượng bạn bỏ nhiều công sức tạo một skill "tạo slide" thật tốt. Bạn chia sẻ với đội và ai cũng thích. Nó bắt đầu trở thành hạ tầng cho doanh nghiệp. Nhưng một số người báo rằng nó không phải lúc nào cũng chạy như mong đợi. Bạn có thể làm gì để chẩn đoán vấn đề?</p>
+<p>Vấn đề là họ đang dùng skill trong agent AI cá nhân của họ, thứ bạn không có quyền truy cập. Họ có thể có các skill khác gây xung đột với skill của bạn. Có thể máy tính của họ có vấn đề. Có thể họ đang dùng một mô hình hoặc harness (chương trình chạy agent)<sup class="fnref" data-fn='Harness là chương trình…'><a id="ref5" href="#fn5">5</a></sup> cũ hay yếu. Bạn không biết, và cũng không có cách tốt để tìm ra (trừ khi họ đưa laptop cho bạn).</p>
+<p>Hầu hết các đội ngày nay đều dùng skill, nhưng chúng tôi tin công việc sẽ ngày càng chuyển sang agent dùng chung — thứ mà một số người bắt đầu gọi là "nhà máy" — có thể được cải tiến liên tục dễ dàng hơn nhiều so với skill.</p>
+<p>Nếu skill tạo slide là một nhà máy, thì agent tạo slide thực sự sẽ là hạ tầng dùng chung. Đồng đội vẫn có thể dùng agent cá nhân để yêu cầu tạo slide, chỉ là việc tạo slide do agent của nhà máy đảm nhận. Nhờ vậy, người quản lý nhà máy có thể gỡ lỗi, tối ưu và cập nhật liên tục. Bạn thậm chí có thể nhờ một agent làm việc này giúp, tạo ra một hệ thống tự cải tiến tự động!</p>
+<p>Vì sao điều này quan trọng? Bạn muốn những người xây dựng AI giỏi nhất, nhiệt huyết nhất tạo ra những hệ thống tốt nhất có thể, và bạn muốn mọi người khác đều được hưởng lợi từ đó.</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn5" value="5"><strong>Harness là chương trình…</strong> Harness là chương trình vận hành mô hình AI, giúp nó xử lý lỗi, chạy lâu hơn và quản lý ngữ cảnh. <a href="#ref5" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="from-chats-to-systems"><h2><span class="sec-num">2.5</span>Từ cuộc chat đến hệ thống</h2>
+<p>Chat một lần với AI rất tuyệt, nhưng nếu lúc duy nhất có agent làm việc thay bạn là khi bạn quyết định gửi tin nhắn cho nó, bạn đang bỏ lỡ nhiều thứ.</p>
+<p>Công ty là những gì nó làm, và hầu hết việc công ty làm đều do một trong hai loại kích hoạt (trigger) gây ra:</p>
+<table>
+<thead>
+<tr>
+<th>Loại kích hoạt</th>
+<th>Giải thích</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theo lịch</td>
+<td>Diễn ra vào thời điểm định kỳ</td>
+<td>Chốt sổ kế toán hằng tháng, họp standup hằng ngày, họp hội đồng quản trị hằng quý, báo cáo chỉ số hằng tuần, 1:1 với quản lý hai tuần một lần, đánh giá hiệu suất hằng năm</td>
+</tr>
+<tr>
+<td>Theo sự kiện</td>
+<td>Khi X xảy ra, ta làm Y</td>
+<td>Nhận email hỗ trợ, form khách hàng tiềm năng được điền, tài khoản được tạo, tin nhắn Slack được gửi, ý tưởng nảy ra trong cuộc họp, tin nóng</td>
+</tr>
+</tbody>
+</table>
+<p>Khi một người trong công ty quyết định chat với agent, đó là một dạng nhiệm vụ theo sự kiện. Có điều gì đó khiến người đó nghĩ: "Mình nên hỏi AI chuyện này." Điều đó tốt, nhưng nó phụ thuộc vào việc có người để ý.</p>
+<p>Để lên một tầng cao hơn, từ chỗ chỉ chat sang tạo ra hệ thống, hãy nghĩ về những kích hoạt theo lịch và theo sự kiện có thể <em>tự động</em> đánh thức agent và làm việc cho bạn. Ví dụ, có thể bạn đã có agent xử lý sơ bộ email hỗ trợ. Bạn có bản quét tin tức hằng ngày chưa? Còn agent chuyển phản hồi sản phẩm đến đúng đội? Theo dõi thảo luận trên mạng xã hội? Bạn có thể sáng tạo tùy ý.</p>
+<p>Nhưng kích hoạt mới chỉ là khởi đầu. Làm sao để chắc chắn agent làm đúng, đáng tin cậy, lần nào cũng vậy?</p>
+</section>
+<section id="configuration-tax"><h2><span class="sec-num">2.6</span>Đừng trả &quot;thuế cấu hình&quot;</h2>
+<p>Khi có người mới vào đội, tốt hơn là để họ tự thiết lập mọi thứ từ đầu, hay để họ cắm ngay vào các quy trình đã cấu hình sẵn từ ngày đầu tiên?</p>
+<p>Rõ ràng bạn muốn mọi thứ được cấu hình sẵn cho họ, vì hai lý do:</p>
+<p>Thứ nhất, bạn muốn họ làm việc hiệu quả càng sớm càng tốt. Bắt họ tự thiết lập mọi thứ là lãng phí thời gian.</p>
+<p>Thứ hai, bạn muốn hưởng lợi từ chuyên môn hóa và lợi ích của trao đổi. Một số nhân viên có thiên hướng tự nhiên hơn với việc thiết lập agent và nhà máy. Những người khác chỉ đơn giản là sử dụng các agent đó. Bạn muốn tạo không gian để mỗi kiểu người làm điều họ giỏi nhất.</p>
+<p>Vấn đề là hầu hết nền tảng AI chat hiện nay gần như không cho đội nhóm khả năng cấu hình sẵn agent cho nhân viên. Hiện tại, mỗi nhân viên phải tự kết nối các hệ thống của mình, đảm bảo có đúng skill, rồi tự tìm cách dùng.</p>
+<p>Điều này thật vô lý.</p>
+<p>Với nhà máy, mọi người chỉ cần yêu cầu một bộ slide, một báo cáo dữ liệu, một bản sửa lỗi, v.v. — và nhận lại, thường chỉ trong vài phút, ở mức chất lượng cao nhất mà bất kỳ ai trong công ty có thể đạt được. Và nếu có gì trục trặc, nó có thể dễ dàng được phát hiện và cải thiện cho lần chạy sau. Không cần thiết lập.</p>
+</section>
+<section id="one-model-provider"><h2><span class="sec-num">2.7</span>Đừng tự trói mình vào một nhà cung cấp mô hình</h2>
+<p>Lý thuyết xác suất cơ bản cho biết P(A và B) luôn nhỏ hơn hoặc bằng P(A hoặc B). Đó là lý do các vé cược gộp nhiều kèo — dân cá cược gọi là "parlay" — được trả thưởng với tỷ lệ cao hơn.</p>
+<p>Nhưng ở nơi làm việc, chẳng ai thưởng thêm cho những cú đánh vòng vèo như vậy.</p>
+<p>"Ai sẽ làm ra LLM tốt nhất năm tới" và "ai sẽ có không gian làm việc tốt nhất để dùng AI" là hai câu hỏi riêng biệt. Sao phải buộc chúng vào nhau nếu không cần? Bạn có thể chọn một không gian làm việc chỉ tập trung vào việc trở thành tốt nhất, và hỗ trợ mọi mô hình AI. Thuê trí tuệ. Sở hữu ngữ cảnh. Đó là <em>A New Shape for Work</em>.</p>
+<p>Và thực ra, chính khái niệm "LLM tốt nhất" cũng đáng ngờ. Nói chung không có LLM tốt nhất; chỉ có LLM tốt nhất cho một công việc cụ thể.</p>
+<p>Hiện tại, chúng ta thường nghĩ về mô hình AI theo một trục khác biệt duy nhất:</p>
+<p><strong><em>rẻ hơn, nhanh hơn, kém thông minh hơn ↔ đắt hơn, chậm hơn, thông minh hơn</em></strong></p>
+<p>Nhưng theo thời gian, khi thị trường trưởng thành, các trục khác biệt có xu hướng nhân lên. Ngày nay đã có các mô hình "chế độ nhanh" mà bạn có thể trả thêm tiền để dùng. Ngày mai, có thể có các mô hình chuyên về thiết kế, viết lách, tài chính, và nhiều lĩnh vực khác.</p>
+<p>Theo thời gian, việc gắn không gian làm việc của đội với một nhà phát triển mô hình AI duy nhất sẽ ngày càng tốn kém, cũng giống như lý do bạn không muốn chỉ đọc sách của một tác giả.</p>
+</section>
+<section id="jagged-frontier"><h2><span class="sec-num">2.8</span>Một biên giới lởm chởm (theo nhiều nghĩa)</h2>
+<p>Ở Thung lũng Silicon có một khái niệm gọi là "biên giới lởm chởm" (the jagged frontier), về cơ bản nghĩa là các LLM hiện đại có năng lực rất không đồng đều. Chúng siêu phàm ở một số lĩnh vực (code, toán), nhưng yếu đến bất ngờ ở những lĩnh vực khác (viết lách, thiết kế, và đếm số chữ "r" trong từ "strawberry").</p>
+<div class="figgroup"><div class="figtitle">Một biên giới lởm chởm</div><div class="pair"><figure><img src="https://images.ctfassets.net/spoqsaf9291f/7u6ZnDYDoow08GUo5kmrgB/3e3973983fbd19d09dacac89d67a8991/jagged-frontier-1a.jpg?w=1200&q=70&fm=webp" alt="AI là món đồ chơi vui." loading="lazy"><figcaption>AI là món đồ chơi vui.</figcaption></figure><figure><img src="https://images.ctfassets.net/spoqsaf9291f/5Zed4o7Gqd1t1vaFkGLauU/b2a8123dbbc78d5a1d6ad22c0be4e01e/jagged-frontier-2a.jpg?w=1200&q=70&fm=webp" alt="AI đang giúp được một số việc." loading="lazy"><figcaption>AI đang giúp được một số việc.</figcaption></figure><figure><img src="https://images.ctfassets.net/spoqsaf9291f/1xiMAPvHAldVtEIZ5DTcGO/8c2172241c6ca79c6f1eaa733d8a3e45/jagged-frontier-3a.jpg?w=1200&q=70&fm=webp" alt="Đôi khi AI tuyệt vời, đôi khi lại ngớ ngẩn." loading="lazy"><figcaption>Đôi khi AI tuyệt vời, đôi khi lại ngớ ngẩn.</figcaption></figure></div></div>
+<p>Tuy nhiên, có một biên giới AI lởm chởm khác, có lẽ liên quan đến bạn nhiều hơn: một số tổ chức, có thể là đối thủ của bạn, dùng AI thành thạo hơn những tổ chức khác cả nghìn lần. Và trong một tổ chức, ta cũng thấy quy luật lũy thừa đó: một số thành viên thành thạo AI hơn người khác cả nghìn lần. Những người này đào sâu tìm hiểu AI, thử nghiệm liên tục, và cố gắng chia sẻ những gì hiệu quả, nhưng chỉ thành công có hạn.</p>
+<p>Cần nói rõ, việc một số người có hứng thú và năng khiếu hơn với một số loại công việc là bình thường — thực ra là tất yếu! Điều cốt yếu là bạn có khai thác được năng lượng của họ để xây dựng những hệ thống dùng chung, lặp lại được mà mọi người khác có thể dùng và hưởng lợi hay không. Và điều này là không thể nếu không có các lớp ngữ cảnh, skill, agent và quản trị dùng chung.</p>
+<p>Nếu điều đó nghe hợp lý với bạn, hãy chuyển sang lớp nền tảng nhất trong tất cả. Nếu bạn chỉ thêm một thành phần vào hệ thống, hãy để nó là: hệ thống ngữ cảnh.</p>
+</section>
+</div>
+<div class="chapter" id="context-system"><header class="ch-head"><div class="ch-num">Chương 3</div><h1>Giới thiệu hệ thống ngữ cảnh</h1></header>
+<p>Nếu bạn hỏi một LLM vào năm 2022, nó sẽ trả lời bằng thông tin nó được huấn luyện — và chỉ thông tin đó. Theo một nghĩa nào đó, nó chỉ có thể nhìn vào bên trong. Năm 2022, LLM không thể tra cứu gì trên mạng hay trong các hệ thống nội bộ công ty bạn. Tất cả những gì nó làm được là chọn token (đơn vị nhỏ nhất của văn bản mà mô hình xử lý)<sup class="fnref" data-fn='Token là đơn vị nhỏ nhất…'><a id="ref6" href="#fn6">6</a></sup> nào có khả năng xuất hiện tiếp theo.</p>
+<p>Rồi vào mùa hè năm 2023, các nhà nghiên cứu phát triển ra một thứ tuyệt vời: khả năng dùng công cụ (tool use). Cuối cùng, LLM đã có thể kết nối với các hệ thống khác. Chẳng hạn, bạn có thể cho LLM một công cụ tìm kiếm web để nó truy cập thông tin hiếm hoặc mới không có trong dữ liệu huấn luyện. Bạn có thể cho nó công cụ truy vấn cơ sở dữ liệu để nó chạy báo cáo cho bạn. Hoặc thậm chí cho nó những công cụ rủi ro, như khả năng chạy bất kỳ lệnh nào trên máy tính của bạn. Đây là lúc thuật ngữ "agent" trở nên phổ biến. LLM không còn chỉ để trò chuyện — bỗng nhiên chúng dùng công cụ để làm những việc thực tế, hữu hình trong thế giới.</p>
+<p>Câu hỏi là: làm sao thiết lập để agent hoàn thành mục tiêu bạn giao? Chúng nên được dùng những công cụ nào?</p>
+<p>Với hầu hết agent, công cụ quan trọng nhất là quyền truy cập vào nơi đội của bạn giao tiếp và lưu trữ kiến thức. Đây là điều phân biệt "một nhân viên mới, thiên tài và không biết mệt" với "một người ngoài thông minh". Hệ thống này càng được cấu trúc tốt, agent càng có cơ hội hoàn thành mục tiêu bạn giao. Đó là mục đích của hệ thống ngữ cảnh.</p>
+<figure><img src="https://images.ctfassets.net/spoqsaf9291f/7Jr2S5VjVgegcG0Q0HrTsy/abf58dc582c0b7e64f03968c086edce8/company-topology.jpg?w=2000&q=70&fm=webp" alt="Cấu trúc thông tin của một công ty trong hệ thống ngữ cảnh" loading="lazy"><figcaption>Cấu trúc thông tin của một công ty trong hệ thống ngữ cảnh</figcaption></figure>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn6" value="6"><strong>Token là đơn vị nhỏ nhất…</strong> Token là các đơn vị văn bản mà LLM được huấn luyện trên đó, có thể nhỏ như một chữ cái hoặc lớn như cả một từ. <a href="#ref6" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+<section id="what-is-a-context-system"><h2><span class="sec-num">3.1</span>Hệ thống ngữ cảnh là gì?</h2>
+<p>Nhưng hệ thống ngữ cảnh thực chất là gì? Nói rộng ra, hệ thống ngữ cảnh làm sáu việc:</p>
+<ol>
+<li>Lưu trữ toàn bộ thông tin và kiến thức thiết yếu của công ty</li>
+<li>Đảm bảo mọi thứ được tổ chức tốt và có chỗ hợp lý để đặt vào</li>
+<li>Quản trị mọi thứ bằng phân quyền chi tiết và kiểm soát phiên bản</li>
+<li>Hiển thị thông tin theo bất kỳ cách nào bạn muốn</li>
+<li>Mang lại trải nghiệm cộng tác tuyệt vời cho đội (bình luận, di động, máy tính, v.v.)</li>
+<li>Hoạt động trơn tru với mọi agent</li>
+</ol>
+<p>Hãy cùng phân tích từng điểm.</p>
+</section>
+<section id="why-not-roll-your-own"><h2><span class="sec-num">3.2</span>Sao không tự làm lấy?</h2>
+<p>Xét theo bất kỳ thước đo nào, lượng phần mềm mới được tạo ra mỗi ngày đang tăng theo cấp số nhân.</p>
+<p>Nhưng toàn bộ số code mới này đang làm gì? Do các startup mới tạo ra? Phần mềm cá nhân? Có một chút. Nhưng chủ yếu là người trong các công ty hiện có tự làm công cụ để giải quyết vấn đề của chính họ. Ví dụ: công cụ nội bộ, bản mẫu, thử nghiệm quy trình, dashboard, và nhiều thứ khác. (Và người làm ra chúng thường không phải kỹ sư truyền thống.)</p>
+<p>Việc số code này được tạo ra ngay từ đầu là bằng chứng cho thấy mọi người muốn linh hoạt hơn những gì công cụ hiện có mang lại. Sự linh hoạt là quan trọng, nhưng "code thô triển khai trên internet" thường không phải vật chứa tốt nhất — vì vài lý do:</p>
+<ol>
+<li><strong>Bảo mật.</strong> Trong thời đại tấn công mạng dùng LLM, công ty cần một nền tảng an toàn, đáng tin cậy hơn để các ứng dụng và sản phẩm được chia sẻ, tìm thấy, phát triển tiếp và bảo vệ.</li>
+<li><strong>Tích hợp agent.</strong> Nếu dữ liệu công ty nằm rải rác giữa một chòm sao ứng dụng tự làm, agent sẽ tìm và làm việc với nó thế nào? Có tìm kiếm được không? Không, trừ khi bạn đầu tư vào đánh chỉ mục, embedding, v.v. Đây là một chi phí cố định khổng lồ mà bạn không muốn trả cho từng dự án tự làm.</li>
+<li><strong>Quản trị.</strong> Ai được truy cập dữ liệu? Chuyện gì xảy ra nếu agent xóa nó? Có kiểm soát phiên bản không?</li>
+<li><strong>Cộng tác.</strong> Mọi người xem dữ liệu bằng cách nào? Dữ liệu có dùng được trên di động không? Có hệ thống thông báo cho mọi người biết khi thứ họ quan tâm thay đổi không?</li>
+</ol>
+<p>Tin tốt là một hệ thống ngữ cảnh được thiết kế tốt mang lại cho bạn mọi sự linh hoạt mong muốn, đồng thời cung cấp toàn bộ phần nền tảng nhàm chán mà có lẽ bạn không muốn vibe code. Hãy dành token cho thứ gì đó thú vị hơn.</p>
+</section>
+<section id="structured-object-storage"><h2><span class="sec-num">3.3</span>Lưu trữ đối tượng có cấu trúc</h2>
+<p>Trước thời agent, lưu trữ khá đơn giản. Hầu hết công ty chỉ có vài hệ thống đáp ứng nhu cầu tương đối tốt. Hệ thống chính về cơ bản là một tủ hồ sơ kỹ thuật số cho dữ liệu phi cấu trúc, chứa tài liệu, bài thuyết trình và bảng tính của đội. Rồi họ có thêm vài "hệ thống ghi nhận" (system of record) cho dữ liệu có cấu trúc, thường được gọi bằng ba chữ viết tắt (như CRM, ERP, CMS, ATS, HRIS, v.v.).</p>
+<p>Sáng tạo ban đầu của Notion là kết hợp sức mạnh của cấu trúc với sự tự do của tính linh hoạt. Bạn có thể bắt đầu với một tài liệu nêu mục tiêu dự án, rồi tạo một database để theo dõi các mốc và việc cần làm. Chúng có thể hiển thị dưới dạng lịch hoặc bảng kanban. Nó giống như bộ Lego để tự xây phần mềm của riêng bạn. Notion trở nên phổ biến vì với nhiều công ty, cách họ làm việc không khớp tự nhiên với phần mềm đóng gói sẵn.</p>
+<p>Giờ đây, với agent, nhiều công ty có thể khám phá lợi ích của sự linh hoạt này theo một cách mới. Nhưng họ đang chật vật. Agent đang tạo ra phần mềm may đo, nơi dữ liệu nằm trong các database cấp thấp hoặc file markdown. Nhưng điều này tạo ra nhiều vấn đề không kém những gì nó giải quyết. Hầu hết tổ chức không muốn dữ liệu của mình rải rác trong hàng trăm database Postgres (một hệ quản trị cơ sở dữ liệu phổ biến)<sup class="fnref" data-fn='Postgres là một trong những…'><a id="ref7" href="#fn7">7</a></sup> lạc lõng.</p>
+<p>Nhưng giải pháp không phải là quay lại thế giới của những thư mục đầy tài liệu rời rạc, nơi không có cấu trúc và không thể tận dụng sức mạnh của code mà LLM đã làm cho dễ tiếp cận.</p>
+<p>Điều bạn muốn ở một hệ thống lưu trữ tốt trông như sau:</p>
+<ol>
+<li>Dữ liệu có cấu trúc được lưu có cấu trúc</li>
+<li>Tài liệu phi cấu trúc có thể tự do cùng tồn tại, nhưng được tổ chức hợp lý để con người và agent đều tìm thấy được</li>
+<li>Code có thể vận hành bất cứ thứ gì bạn muốn</li>
+</ol>
+<p>Đây là tương lai của lưu trữ thông tin cho các đội nhóm.</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn7" value="7"><strong>Postgres là một trong những…</strong> Postgres là cơ sở dữ liệu mã nguồn mở được dùng rộng rãi; AI đã giúp cả người không biết lập trình cũng dùng được nó. <a href="#ref7" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="ontology"><h2><span class="sec-num">3.4</span>Ontology</h2>
+<p>Phần trước, "Lưu trữ đối tượng có cấu trúc", nói về tầm quan trọng của khả năng cấu trúc dữ liệu kinh doanh theo bất kỳ cách nào bạn muốn. Điều này dẫn đến câu hỏi: nó <em>nên</em> có cấu trúc gì? Bạn nên mô hình hóa miền nghiệp vụ của mình ra sao?</p>
+<p>Bàn những chuyện này ở Thung lũng Silicon đủ lâu, bạn sẽ gặp từ <em>ontology</em>. Nghe có vẻ rất cổ và rất Hy Lạp, nhưng thực ra thuật ngữ này xuất hiện vào thế kỷ 17–18 từ một nhóm triết gia Khai sáng người Đức quan tâm đến sức mạnh của tư duy lý tính. Họ cần một từ để mô tả ngành nghiên cứu triết học tổng quát nhất về những gì tồn tại — có những loại sự vật nào, và chúng liên hệ với nhau ra sao. Vì vậy họ ghép hai gốc Hy Lạp, <em>onto-</em> ("tồn tại", hay "những gì có thật") và <em>-logia</em> ("nghiên cứu" hay "luận giải"), thành <em>ontology</em> (bản thể luận). Vài trăm năm sau, từ này có một cuộc đời mới như một cách mô tả việc mô hình hóa dữ liệu doanh nghiệp. Thú vị chưa!</p>
+<p>Vậy, quay lại câu hỏi: trong thế giới của bạn có những loại sự vật nào? Chúng liên hệ với nhau ra sao? Và tại sao điều này lại quan trọng?</p>
+<p>Agent phát huy tốt nhất khi thông tin được mô hình hóa và tổ chức đúng cách. Thay vì phải đọc hàng trăm tài liệu rời rạc, chúng có thể di chuyển trong một hệ thống ngữ cảnh được tổ chức tốt một cách nhanh chóng, hiệu quả. Nhờ cấu trúc của dữ liệu, chúng trả lời đúng thường xuyên hơn, nhanh hơn và tốn ít token hơn. Cấu trúc này cũng giúp các mô hình nhỏ hơn thực hiện được những nhiệm vụ tham vọng hơn cho bạn. Và agent có thể bảo trì hệ thống giúp bạn dễ dàng hơn nhiều khi các nguyên tắc tổ chức của hệ thống rõ ràng. Với bất kỳ đội nào muốn tiến nhanh, một hệ thống ngữ cảnh có ontology rõ ràng là điều không thể thương lượng.</p>
+<p>Vậy bắt đầu thế nào?</p>
+<p>Người tham vọng có thể bị cám dỗ tạo ra một ontology phức tạp, nhưng chúng tôi khuyên nên bắt đầu với một tập nhỏ các database cốt lõi. Ví dụ, trong Notion của chính đội chúng tôi có một space (Teamspace – không gian của đội)<sup class="fnref" data-fn='Space hay "Teamspace"…'><a id="ref8" href="#fn8">8</a></sup> tên là CompanyOS với một số ít database chính:</p>
+<ul>
+<li>Projects (Dự án)</li>
+<li>Tasks (Công việc)</li>
+<li>Documents (Tài liệu)</li>
+<li>People (Nhân sự)</li>
+<li>Teams (Đội nhóm)</li>
+<li>Customers (Khách hàng)</li>
+</ul>
+<p>Điều thú vị là các mối quan hệ bạn có thể tạo giữa các loại đối tượng khác nhau. Ví dụ, trong database People có thuộc tính (attribute) "Manager"<sup class="fnref" data-fn='Thuộc tính, đôi khi gọi là…'><a id="ref9" href="#fn9">9</a></sup>, giúp chúng tôi dễ dàng tạo sơ đồ tổ chức. Mỗi người có thể thuộc một hoặc nhiều đội. Projects có thuộc tính DRI (Directly Responsible Individual – người chịu trách nhiệm trực tiếp) có thể gán cho một người trong database People.</p>
+<p>Bài tập mô hình hóa dữ liệu kiểu này sẽ quen thuộc với bất kỳ ai có nền tảng lập trình. Nhưng với Notion, không cần học code. Bạn chỉ cần tư duy hệ thống.</p>
+<p>Không có tư duy hệ thống, mỗi trang được coi là một tài liệu độc lập. Về cơ bản là một tờ giấy nháp. Với một hệ thống liên kết, con người và agent dễ dàng tìm đúng tài liệu cho đúng việc.</p>
+<p>Ví dụ, thay vì chỉ tìm "Q4 roadmap" (có thể khớp ngữ nghĩa với hàng trăm tài liệu không liên quan), bạn có thể có một database Quarterly Plans (Kế hoạch quý), mỗi dòng là một kế hoạch quý. Và trong các database Meetings và Documents, có thể có liên kết tới một kế hoạch quý. Giờ đây, tất cả những gì agent (hay con người) cần làm là vào mục <em>Q4 2026</em> trong Quarterly Plans, và có thể lấy mọi cuộc họp, tài liệu, công việc liên quan và nhiều thứ khác chỉ với một lệnh.</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn8" value="8"><strong>Space hay &quot;Teamspace&quot;…</strong> Teamspace là một vùng chứa nội dung trong workspace Notion, dùng để kiểm soát ai được truy cập những gì. <a href="#ref8" class="back" aria-label="Quay lại">↩</a></li>
+<li id="fn9" value="9"><strong>Thuộc tính, đôi khi gọi là…</strong> Thuộc tính (property) là các trường có cấu trúc của một database, giống như các cột trong bảng tính. <a href="#ref9" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="fractal-structure"><h2><span class="sec-num">3.5</span>Cấu trúc phân dạng (fractal)</h2>
+<p>Ngoài các database cốt lõi mà công ty dựa vào, những database dùng một lần cũng được lợi khi có chút cấu trúc.</p>
+<p>Ví dụ, cuốn cẩm nang này từng là một dự án trong database Projects chính của Notion. Nhưng bên trong đó, chúng tôi dùng một database khác để sắp xếp các bản nháp và theo dõi phiên bản. Mỗi bản có số phiên bản và thời điểm tạo. Nếu ai muốn biết hai phiên bản bất kỳ khác nhau ở đâu, họ chỉ cần hỏi agent. Và khi đó, agent có thể dễ dàng đi từ database Projects, đến database theo dõi bản nháp, rồi so sánh hai phiên bản. Không lãng phí token. Và tất nhiên điều này cũng giúp con người dễ thở hơn. Một chút cấu trúc mang lại hiệu quả lớn.</p>
+<p>Bạn muốn việc tạo trật tự trở nên dễ dàng. Một hệ thống ngữ cảnh tốt biến điều đó thành mặc định cho mọi người trong đội, dù họ đang làm với các database nền tảng cốt lõi hay một trang tạm thời.</p>
+</section>
+<section id="syncs"><h2><span class="sec-num">3.6</span>Đồng bộ (Syncs)</h2>
+<p>Khi đã có một ontology tạo chỗ đúng cho mọi thứ, làm sao để lấp đầy nó bằng thông tin? Và bạn <em>có nên</em> cố lấp đầy nó bằng mọi thứ không? Hay có dữ liệu nên để riêng?</p>
+<p>Nói chung, chúng tôi khuyên đồng bộ mọi thứ vào hệ thống ngữ cảnh bạn chọn. Một hệ thống ngữ cảnh tốt cần đưa đúng thông tin đến agent một cách hiệu quả, đồng thời kiểm soát truy cập bằng phân quyền chi tiết và cho bạn khả năng kiểm soát phiên bản. Hóa ra đây là một công việc phức tạp, khó làm tốt. Nhiều hệ thống hiện có của bạn (ví dụ CRM) có thể được tối ưu hoặc chưa được tối ưu để làm việc tốt với agent. Tốt hơn là chọn một nhà cung cấp đẳng cấp thế giới, hút tất cả vào đó, và cung cấp cho agent như một điểm truy cập đơn giản, được quản trị, luôn tốt.</p>
+<p>Bạn vẫn có thể và nên dùng các hệ thống bên ngoài đó! Chỉ là việc cấp cho agent quyền truy cập trực tiếp vào hàng chục nguồn làm tăng độ phức tạp, nhân lên các điểm có thể hỏng, và khó quản trị hơn theo cấp số nhân. Tốt hơn là đồng bộ vào.</p>
+<p>Để minh họa, hãy lấy một ví dụ tưởng như đơn giản. Giả sử bạn có một agent chịu trách nhiệm viết cập nhật tình hình hằng tuần cho tất cả tài khoản khách hàng chủ chốt. Không có hệ thống ngữ cảnh, agent này có thể phải kết nối riêng với Slack hoặc Microsoft Teams (nhiều ngữ cảnh quan trọng nằm trong các kênh Slack hay Teams chia sẻ với khách hàng), CRM, lịch, email, có thể cả vài nguồn phân tích sản phẩm, ứng dụng ghi âm cuộc họp, và nhiều thứ khác. Mỗi hệ thống có cách quản trị và tổ chức dữ liệu riêng, và việc xử lý những khác biệt này tốn token quý giá và làm tăng khả năng sai sót. Chưa kể có hệ thống dễ tìm kiếm và điều hướng hơn hẳn các hệ thống khác.</p>
+<p>Ở Notion, chúng tôi có một đội lớn liên tục đo lường, thử nghiệm và cải tiến công nghệ tìm kiếm. Bất kỳ hệ thống ngữ cảnh tốt nào bạn chọn cũng nên dành nguồn lực đáng kể cho việc này. Nhưng với hầu hết công ty, đây không phải là cốt lõi trong sản phẩm của họ.</p>
+<p>Một lần nữa, hệ thống ngữ cảnh sẽ không thay thế tất cả phần mềm khác của bạn. <em>Nhưng agent cần một nơi trung tâm, tốt để truy cập ngữ cảnh đó.</em> Nó hơi giống một "kho dữ liệu" (data warehouse – nơi tập trung dữ liệu từ nhiều nguồn để phân tích)<sup class="fnref" data-fn='Kho dữ liệu là…'><a id="ref10" href="#fn10">10</a></sup>, nhưng thay vì toàn bộ dữ liệu khách hàng, bạn muốn toàn bộ dữ liệu vận hành nội bộ ở một chỗ. Nếu muốn, cứ gọi nó là "kho ngữ cảnh". Nó giúp agent đưa câu trả lời đúng cho bạn nhanh hơn.</p>
+<p>Đồng bộ dữ liệu vào bằng cách nào? Có hai cách.</p>
+<p>Cách thứ nhất là cái chúng tôi gọi là "managed sync" (đồng bộ được quản lý), do chính hệ thống ngữ cảnh chính thức quản lý. Ví dụ, chúng tôi tập trung rất nhiều vào việc làm cho đồng bộ Salesforce thật xuất sắc; có rất nhiều chi tiết phải làm đúng và phải liên tục theo sát.</p>
+<p>Nhưng nếu bạn dùng một hệ thống mà chúng tôi chưa có managed sync thì sao? Hoặc nếu bạn không thích cách managed sync của chúng tôi hoạt động vì lý do nào đó? Bạn có thể nhờ AI tạo một bản đồng bộ riêng cho mình! Trong Notion, chúng được gọi là <a href="https://developers.notion.com/workers/guides/syncs">worker syncs</a>, nhưng bất kỳ hệ thống ngữ cảnh tốt nào cũng nên có cách dễ dàng để kéo ngữ cảnh từ các nguồn khác vào.</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn10" value="10"><strong>Kho dữ liệu là…</strong> Kho dữ liệu là một cơ sở dữ liệu lớn nơi tổ chức lưu khối lượng lớn dữ liệu có cấu trúc, thường là dữ liệu phân tích. <a href="#ref10" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="meetings"><h2><span class="sec-num">3.7</span>Cuộc họp</h2>
+<p>Có lẽ nguồn ngữ cảnh phong phú nhất cho các đội và công ty là bản ghi cuộc họp. Hệ thống ngữ cảnh tốt coi cuộc họp là một loại đối tượng hạng nhất trong không gian làm việc.</p>
+<p>Lý tưởng nhất, bạn có một database Meetings chính để chứa mọi cuộc họp công khai. Vì cuộc họp thường liên quan đến dự án cụ thể, bạn có thể tạo liên kết cho mỗi cuộc họp tới một hoặc nhiều dự án trong database Projects. Và cuộc họp do con người tổ chức, nên bạn cũng sẽ muốn thiết lập thêm một quan hệ tới bảng People.</p>
+<p>Cấu trúc này giúp agent trả lời câu hỏi về bất kỳ dự án nào một cách cực kỳ hiệu quả. Thay vì tìm những từ khóa tùy ý trong khối dữ liệu lộn xộn khổng lồ, trải trên hàng chục hệ thống, agent chỉ cần tìm đúng dự án, rồi đọc các cập nhật và biên bản họp gần đây.</p>
+<p>Tất nhiên, như ai cũng biết, không phải cuộc họp nào cũng dành để chia sẻ với cả công ty. Điều đó dẫn ta đến chủ đề tiếp theo!</p>
+</section>
+<section id="permissions"><h2><span class="sec-num">3.8</span>Phân quyền</h2>
+<p>Những người (và agent) khác nhau trong tổ chức cần các mức truy cập ngữ cảnh khác nhau.</p>
+<p>Hệ thống ngữ cảnh của bạn cần đáp ứng bất kỳ mức chi tiết nào bạn muốn mà không tạo ra một mớ phân quyền hỗn độn. Vì hầu hết công ty không dùng một hệ thống tổ chức kiến thức tốt, tài liệu mặc định là riêng tư và chỉ được chia sẻ ngẫu hứng với vài người.</p>
+<p>Điều này tạo ra hai vấn đề.</p>
+<p>Thứ nhất, việc chia sẻ thủ công từng tài liệu cho một nhóm người rất phiền. Bạn dễ quên vài người cần quyền truy cập, và nó chiếm thời gian quý báu lẽ ra dành cho việc hiệu quả hơn.</p>
+<p>Thứ hai, và có lẽ quan trọng hơn, các nhóm cần quyền truy cập thay đổi theo thời gian. Người mới vào đội hoặc được thăng chức. Làm sao tự động chia sẻ mọi thứ cần thiết với họ?</p>
+<p>Giải pháp là dùng hệ thống phân quyền theo nhóm. Định nghĩa các nhóm người, và chia sẻ quyền truy cập cho nhóm thay vì cho từng người cụ thể.</p>
+<p>Nhưng ngoài nhóm, hệ thống ngữ cảnh còn nên làm nhiều hơn để giữ cấu trúc thông tin gọn gàng. Ví dụ, phân quyền theo dòng và theo cột hóa ra cực kỳ hữu ích.</p>
+<p>Giả sử bạn muốn lưu thông tin lương trong database People. Bạn có thể thấy nó quá nhạy cảm để chia sẻ rộng rãi, nên chỉ muốn một số người truy cập được. Bạn nên tạo một database riêng tư mới? Hay hợp lý hơn là chỉ có một cột riêng tư trong cùng database mà chỉ một số người truy cập được? Trong nhiều trường hợp, cách thứ hai tốt hơn hẳn; bạn không muốn tạo cả một database mới, trùng lặp chỉ để quản lý quyền riêng tư cho một mẩu thông tin cụ thể.</p>
+<p>Phân quyền theo dòng cũng hữu ích. Ví dụ, bạn có database Performance Reviews (Đánh giá hiệu suất), nhưng muốn mỗi người chỉ thấy những bản đánh giá do chính họ viết. Một hệ thống ngữ cảnh tốt nên cho phép điều này.</p>
+</section>
+<section id="editing-and-collaboration"><h2><span class="sec-num">3.9</span>Trải nghiệm chỉnh sửa và cộng tác</h2>
+<p>Từ đầu đến giờ, chúng ta nói về agent AI như người dùng chính của hệ thống ngữ cảnh. Nhưng tất nhiên, hệ thống ngữ cảnh cũng cần tuyệt vời với con người.</p>
+<p>Đó là lý do bạn cần một hệ thống ngữ cảnh có giao diện được trau chuốt cho việc đọc, viết và cộng tác. Nó cần có ứng dụng máy tính và di động nhanh. Thông báo là bắt buộc. Bạn cần đề xuất chỉnh sửa, bình luận, @mention và tất cả những chi tiết nhỏ giúp mọi người làm việc cùng nhau.</p>
+<p>Với database, bạn muốn các chế độ xem khác nhau tùy công việc. Công việc (task) rất hợp với bảng kanban (bảng chia cột theo trạng thái công việc)<sup class="fnref" data-fn='Bảng kanban là…'><a id="ref11" href="#fn11">11</a></sup>. Lộ trình sản phẩm hợp với chế độ timeline. Lịch biên tập cần chế độ lịch. Và đôi khi bạn chỉ cần một bảng kiểu truyền thống. Nếu bạn muốn một chế độ xem hoàn toàn tùy chỉnh, một dạng trực quan hóa hoàn toàn mới, hay thậm chí một ứng dụng tùy chỉnh, bạn cũng nên làm được.</p>
+<p>Tất cả những thứ này cần nhanh. Chúng cần dễ tiếp cận với mọi người dùng, bất kể khả năng. Lý tưởng là còn đẹp nữa. Những chi tiết này khó làm đúng. Chúng tôi không thể tự đánh giá Notion đã đáp ứng kỳ vọng về chất lượng đến đâu. Chỉ bạn mới đánh giá được. Tất cả những gì chúng tôi có thể nói là chúng tôi làm việc không ngừng để xứng đáng với niềm tin của bạn. Bạn không nên kỳ vọng gì thấp hơn từ đơn vị làm ra phần mềm chứa thông tin thiết yếu nhất của công ty mình.</p>
+<aside class="footnotes"><div class="fn-head">Chú thích</div><ol>
+<li id="fn11" value="11"><strong>Bảng kanban là…</strong> Bảng kanban trực quan hóa công việc di chuyển qua các giai đoạn, thường gồm ba cột: Cần làm, Đang làm và Xong. <a href="#ref11" class="back" aria-label="Quay lại">↩</a></li>
+</ol></aside>
+</section>
+<section id="validation"><h2><span class="sec-num">3.10</span>Kiểm tra tính hợp lệ</h2>
+<p>Nếu nhiệm vụ của hệ thống ngữ cảnh là giữ thông tin chính xác, quan trọng với đội, thì phải không thể nhập một số loại thông tin "xấu" vào hệ thống. Ví dụ, khi bạn điền form trên website để đăng ký khách mời dự tiệc tối, nó có thể báo lỗi nếu bạn quên nhập thứ quan trọng, như yêu cầu về chế độ ăn. Hệ thống ngữ cảnh của bạn cũng nên làm được như vậy.</p>
+<p>Với AI, những kiểu kiểm tra thú vị hơn trở nên khả thi. Bạn có thể cho các bản ghi nhớ sản phẩm (product memo) chạy qua bước kiểm tra để chắc chắn chúng trả lời những câu hỏi then chốt bạn muốn. Bạn có thể đảm bảo những tờ giấy rời được xếp đúng chỗ. Thậm chí có thể đảm bảo các quyết định và thông tin mới được phản ánh đầy đủ ở mọi trang trong không gian làm việc.</p>
+<p>Mục tiêu của một hệ thống ngữ cảnh tốt không chỉ là lưu trữ thông tin. Mà là đảm bảo thông tin chính xác, được tổ chức tốt và đạt chuẩn.</p>
+</section>
+<section id="curing-context-rot"><h2><span class="sec-num">3.11</span>Chữa &quot;ngữ cảnh mục rữa&quot;</h2>
+<p>Nếu hệ thống ngữ cảnh dùng để lưu thông tin chính xác, cập nhật và giúp agent lẫn con người dễ dàng truy cập, thì Kẻ thù số 1 là ngữ cảnh kém chất lượng. Ngữ cảnh cũ, dưới chuẩn, thiếu sót, sắp xếp sai, đặt nhầm chỗ và lỗi thời có ở khắp nơi. Trước đây, chúng ta cố dọn dẹp thủ công, hoặc đành sống chung với nó.</p>
+<p>Nhưng giờ đây, agent giúp ta bảo trì hệ thống ngữ cảnh theo những cách mà trước đây chẳng ai đủ sức làm.</p>
+<p>Ở phần tiếp theo, chúng ta sẽ tìm hiểu cách điều đó vận hành và, có lẽ quan trọng hơn, giới thiệu một ý tưởng tổng quát hơn mà chúng tôi tin sẽ định hình lại cách hầu hết các quy trình làm việc hiện đại vận hành.</p>
+</section>
+</div>
+<div class="chapter" id="factories"><header class="ch-head"><div class="ch-num">Chương 4</div><h1>Nhà máy</h1></header>
+<section id="what-is-a-factory"><h2><span class="sec-num">4.1</span>Nhà máy là gì?</h2>
+<p>Nhà máy là các hệ thống AI dùng chung được thiết kế để xử lý những nhiệm vụ cụ thể của tổ chức. Ví dụ, một đội có thể thiết lập một nhà máy agent để tự động viết cập nhật tình hình dự án hằng tuần cho mọi đội. Đây là cách tuyệt vời để giữ hệ thống ngữ cảnh luôn cập nhật, nhưng điều khiến nó trở thành nhà máy là <em>một số ít người có thể thiết lập và làm cho nó tốt.</em> Mọi người khác hưởng lợi mà không cần biết nhiều về cách nó vận hành. Điều này mở ra phép màu của "chuyên môn hóa và lợi ích của trao đổi". Bạn có thể tự xây nhà máy, hoặc mua từ nhà cung cấp.</p>
+<p>Dưới đây là vài ví dụ có lẽ bạn đã quen (dù có thể chưa gọi chúng là nhà máy):</p>
+<ul>
+<li><strong>Nhà máy trải nghiệm khách hàng:</strong> Khách hàng gửi email hoặc chat với bộ phận hỗ trợ, và agent tự xử lý, hoặc trong một số trường hợp quyết định chuyển lên cho con người.</li>
+<li><strong>Nhà máy slide:</strong> Nhiều đội cần tạo đi tạo lại cùng một loại slide — và mất thời gian chỉnh sửa qua lại với agent AI cá nhân không có đủ chỉ dẫn. Nhà máy có thể cung cấp một hệ thống dùng chung, dễ dùng và cho ra kết quả chuẩn hóa.</li>
+<li><strong>Nhà máy sửa lỗi:</strong> Sự cố phần mềm được phát hiện trên môi trường production và kích hoạt agent điều tra, sửa, tạo pull request (thuật ngữ kỹ thuật phần mềm nghĩa là "đề xuất thay đổi mã nguồn"), và đôi khi tự động merge luôn nếu các agent review đối kháng đánh giá là đủ an toàn.</li>
+<li><strong>Nhà máy dữ liệu:</strong> Đồng đội đặt câu hỏi về dữ liệu ("Tuần trước bao nhiêu người gọi bánh sandwich gà? Món này có đang được ưa chuộng hơn không?"), agent hỏi lại để làm rõ, truy cập kho dữ liệu, và dựng một bản giải thích dữ liệu trực quan, tương tác để chia sẻ với đồng đội. Sau đó, chuyên gia con người xem xét các mẫu để đảm bảo độ chính xác và tinh chỉnh hành vi của agent.</li>
+<li><strong>Nhà máy tiếp nhận khách hàng:</strong> Khi ký được khách hàng mới, nhiều đội khởi động một quy trình kích hoạt nhiều hành động khác nhau. Nó đòi hỏi trí thông minh, nhưng bạn cần nó diễn ra gần như y hệt nhau mỗi lần. Nhà máy cũng rất hợp cho việc này!</li>
+</ul>
+<p>Mọi nhà máy đều có vài thuộc tính thiết yếu phân biệt nó với chat AI thông thường hay agent cá nhân.</p>
+<p>Đó là…</p>
+<ol>
+<li><strong>Cụ thể (Specific):</strong> được thiết kế cho một số loại nhiệm vụ nhất định, không phải mọi thứ</li>
+<li><strong>Dùng chung (Shared):</strong> nhiều người trong đội có thể sử dụng</li>
+<li><strong>Được giám sát (Scrutinized):</strong> một số thành viên trong đội theo dõi agent để đảm bảo nó hoạt động đúng</li>
+</ol>
+<p>Ví dụ, bạn có thể nhờ một agent làm đủ loại việc — từ phân loại hộp thư đến brainstorm chiến lược. Nhưng đó không tính là nhà máy, vì nó không cụ thể.</p>
+<p>Hoặc bạn có thể cho agent cá nhân bộ nhớ hay chỉ dẫn tùy chỉnh để cải thiện hiệu suất, nhưng không ai khác được hưởng lợi ngoài bạn.</p>
+<p>Và nếu bạn có agent cá nhân kết nối với kho dữ liệu và có thể nhờ nó trả lời câu hỏi dữ liệu, đó vẫn chưa phải nhà máy. Vì không ai trong đội theo dõi agent đó để đảm bảo nó hoạt động tốt.</p>
+</section>
+<section id="why-factories-matter"><h2><span class="sec-num">4.2</span>Vì sao nhà máy quan trọng</h2>
+<p>Kiến trúc "nhà máy AI" cho phép chuyên môn hóa và lợi ích của trao đổi. Như nhà kinh tế học Adam Smith đã lập luận từ hàng trăm năm trước, đây là nền tảng chính của mọi sự thịnh vượng kinh tế.</p>
+<p>Hãy tưởng tượng nếu mọi người trong đội trải nghiệm khách hàng phải tự huấn luyện và vận hành agent riêng để trả lời email hỗ trợ khách hàng. So với mô hình nhà máy tiêu chuẩn mà hầu hết công ty áp dụng, cách này có nhiều bất lợi. Dưới đây là một vài điểm:</p>
+<ul>
+<li>Có rất nhiều công sức lãng phí, trùng lặp khi ai cũng tự thiết lập agent riêng. Những chi phí cố định này chỉ nên phát sinh một lần.</li>
+<li>Chất lượng sẽ chênh lệch rất lớn, vì không phải ai cũng thiết lập agent giống nhau, hay với cùng mức công sức và độ tinh vi.</li>
+<li>Ngay cả agent tốt nhất do người giỏi nhất trong đội tự thiết lập cho mình cũng có lẽ kém xa một nhà máy mà nhiều người dồn năng lượng và sự tập trung vào.</li>
+<li>Cải tiến không cộng dồn. Khi một người tìm ra cách cải tiến, người khác phải tự khám phá và áp dụng thủ công.</li>
+<li>Nghỉ việc đặc biệt gây hại trong mô hình này.</li>
+<li>Khó đưa ra phán đoán tốt về việc huấn luyện agent khi bạn chỉ có ít dữ liệu. Một đội trung tâm theo dõi một nghìn lần chạy mỗi ngày (với công cụ giám sát AI tinh vi hơn) sẽ có phán đoán tốt hơn hai mươi lăm người mỗi người quan sát thủ công bốn mươi lần chạy.</li>
+</ul>
+<div class="figgroup"><div class="figtitle">Quy mô mang lại lợi ích</div><div class="pair"><figure><img src="https://images.ctfassets.net/spoqsaf9291f/7Fn9rsE8LfoLErMxQ9CTCm/641d9303827dd00c5a17862865df99ca/small-team.jpg?w=1600&q=70&fm=webp" alt="Đội 4 người: người xây dựng chiếm 50% thời gian của đội" loading="lazy"><figcaption>Đội 4 người: người xây dựng chiếm 50% thời gian của đội</figcaption></figure><figure><img src="https://images.ctfassets.net/spoqsaf9291f/4JyM7jdD4aoBI7G3TIr4B1/ac7af7ac85465c9fb61c9bf1d1f8af86/large-team.jpg?w=1600&q=70&fm=webp" alt="Đội 36 người: người xây dựng chỉ chiếm 5,6% thời gian của đội" loading="lazy"><figcaption>Đội 36 người: người xây dựng chỉ chiếm 5,6% thời gian của đội</figcaption></figure></div></div>
+<p>Hãy làm cho khái niệm trừu tượng "chất lượng" cụ thể hơn một chút. Cụ thể, hãy xét rủi ro bảo mật và quyền riêng tư. Nếu mỗi người trong đội tự quyết định agent của mình được truy cập những gì (hoặc agent được làm những hành động nào mà không cần phê duyệt), thì mức chất lượng trung bình có nằm trong ngưỡng chấp nhận được hay không cũng chẳng quan trọng. Điều duy nhất quan trọng là các sự kiện đuôi — chỉ cần một lỗ hổng bảo mật nghiêm trọng ở một agent là đủ gây thiệt hại đáng kể.</p>
+<div class="figgroup"><div class="figtitle">Nhiệm vụ lớn hơn, ít sai sót hơn</div><div class="pair"><figure><img src="https://images.ctfassets.net/spoqsaf9291f/6kAfsINwAjwsFjrW0tGAlo/fd8e1347a2ec5ecf99abe342eb026493/personal-agent.jpg?w=1600&q=70&fm=webp" alt="Agent cá nhân" loading="lazy"><figcaption>Agent cá nhân</figcaption></figure><figure><img src="https://images.ctfassets.net/spoqsaf9291f/1pzoZ4KDS3VBzUtW667TxX/4ec9ce00986fc47d269ee76b892a2da1/factory.jpg?w=1600&q=70&fm=webp" alt="Nhà máy dùng chung" loading="lazy"><figcaption>Nhà máy dùng chung</figcaption></figure></div></div>
+<p>Mọi người vẫn sẽ dùng agent cá nhân để giúp họ làm việc (bao gồm hỗ trợ xây dựng, giám sát và mở rộng nhà máy), nhưng vì những lý do nêu trên, chúng tôi tin rằng phần lớn công việc AI có giá trị kinh tế cao nhất trong tương lai sẽ diễn ra trong nhà máy, thay vì thông qua và bởi agent cá nhân.</p>
+</section>
+<section id="what-about-skills"><h2><span class="sec-num">4.3</span>Còn skill thì sao?</h2>
+<p>Nhà máy và skill khác nhau ở đâu? Nếu một người tạo ra một skill tuyệt vời và mọi người khác đều được hưởng lợi, chẳng phải thế là đủ sao? Chưa hẳn.</p>
+<p>Skill là một dạng tiền-nhà máy. Chúng cho phép các agent khác nhau dùng chung một số chỉ dẫn, tạo ra một mức độ chuyên môn hóa và lợi ích của trao đổi. Nhưng skill thiếu vài thành phần then chốt đã liệt kê ở trên:</p>
+<ul>
+<li><strong>Skill không được giám sát.</strong> Nếu ai cũng dùng agent cá nhân riêng, có lẽ sẽ không có cách tốt để một nhóm người cụ thể quan sát từng agent nhằm tối ưu hiệu suất và xử lý vấn đề.</li>
+<li><strong>Skill không thực sự được dùng chung.</strong> Thứ duy nhất được chia sẻ chỉ là vài đoạn văn bản. Nhưng vì agent và máy tính của nó không được dùng chung, đủ thứ có thể trục trặc. Ngữ cảnh không được chia sẻ, nghĩa là bài học có thể tích lũy hoặc không. Người dùng phải tự quản lý connector và các phần mềm phụ thuộc. Agent có thể không chạy nếu họ gập laptop, và các skill, chỉ dẫn xung đột có thể khiến hành vi của agent kém ổn định hơn.</li>
+</ul>
+<p>Skill dùng chung tốt hơn nhiều so với không chia sẻ gì, nhưng theo thời gian sẽ có nhiều công việc hơn chuyển sang môi trường kiểu nhà máy.</p>
+</section>
+<section id="what-a-factory-is-not"><h2><span class="sec-num">4.4</span>Nhà máy không phải là gì</h2>
+<p>Đôi khi bạn sẽ nghe người ta nói về "nhà máy phần mềm" (software factory), thậm chí đôi khi gọi là "nhà máy tối" (dark factory), nghĩa là phần mềm được viết, review và có thể cả triển khai hoàn toàn bởi AI mà không có sự giám sát của con người ở bất kỳ khâu nào. Đây không phải điều chúng tôi muốn nói khi nhắc đến nhà máy, vì hai lý do.</p>
+<p>Thứ nhất, nhà máy không chỉ để làm phần mềm. Chúng có thể dùng cho đủ loại công việc tri thức.</p>
+<p>Thứ hai, con người có thể tham gia nhà máy theo bất kỳ cách nào họ muốn. Có nhiều phần trong quy trình của nhà máy đòi hỏi sự sáng tạo và phán đoán của con người. Bạn tự quyết định tham gia ở đâu và như thế nào.</p>
+<p>"Nhà máy phần mềm" là thuật ngữ phổ biến vì agent rất giỏi viết code, và đó là việc mà một số nhà máy đầu tiên được xây để làm. Nhưng mô hình "nhà máy" không hề chỉ giới hạn ở phần mềm. Tất cả những gì chúng tôi muốn nói khi nhắc đến "nhà máy" là một agent (hoặc một tập hợp agent) được thiết lập để xử lý những loại nhiệm vụ cụ thể. Nhiều người có thể dùng nó, và nó có thể được người quản lý nhà máy giám sát, cải tiến liên tục.</p>
+</section>
+<section id="economies-of-scale"><h2><span class="sec-num">4.5</span>Lợi thế kinh tế theo quy mô</h2>
+<p>Trong cuộc Cách mạng Công nghiệp đầu tiên, phát minh ra động cơ hơi nước hay máy dệt chạy bằng điện là chưa đủ. Để những phát minh đó có ý nghĩa kinh tế, phải có người đưa chúng vào sản xuất — nghĩa là phải có đất đai, lao động lành nghề, máy móc, công cụ, nguồn vốn và mọi thứ cần thiết khác để dựng một nhà máy vật lý. Chi phí cố định để tạo và vận hành nhà máy như vậy lớn hơn hẳn chi phí biến đổi như nguyên liệu thô. Vì thế, để có lãi, phải sản xuất trên một ngưỡng nhất định.</p>
+<p>Agent và nhà máy AI giống như phiên bản thu nhỏ của điều này. Ví dụ, giả sử bạn muốn agent tạo slide theo phong cách của công ty. Có thể bạn mất nửa ngày mày mò để làm ra một phiên bản tạm ổn. Chỉ cho một bộ slide thì có lẽ không đáng. Bạn tự làm slide trong một giờ là xong.</p>
+<blockquote class="pull">
+<p>Vì chi phí cố định của nhà máy AI quá nhỏ, động lực kinh tế để tập trung hóa và mở rộng quy mô trở nên khó nhận ra, chứ không rõ ràng như với nhà máy vật lý.</p>
+</blockquote>
+<p>Nhưng nếu ngày nào bạn cũng làm slide thì sao? Hoặc cả một đội hai mươi người ngày nào cũng làm slide? Và nếu vài ngày tập trung vào hệ thống AI cho ra những bộ slide tốt hơn đáng kể? Khi đó, dành vài ngày tập trung vào hệ thống AI để có slide tốt hơn hẳn chẳng phải rõ ràng là đáng sao? Khi giá trị đầu ra tăng lên, mức đầu tư ngày càng cao vào hệ thống trở nên hợp lý. Đó là bản chất của chi phí cố định.</p>
+<p>Với cả nhà máy AI lẫn nhà máy vật lý, chi phí cố định chiếm ưu thế. Khác biệt lớn là nhà máy vật lý khó tạo ra hơn nhà máy AI nhiều bậc độ lớn — hãy nghĩ đến mức tối thiểu "nhiều năm và hàng triệu đô" so với "vài giờ và vài trăm đô".</p>
+<p>Vì chi phí cố định của nhà máy AI quá nhỏ, động lực kinh tế để tập trung hóa và mở rộng quy mô trở nên khó nhận ra, chứ không rõ ràng như với nhà máy vật lý. Việc ai cũng tự tạo quy trình agent cá nhân có vẻ dễ đến mức chúng ta bỏ qua thực tế rằng nó kém hiệu quả khủng khiếp so với những gì hệ thống dùng chung có thể làm được.</p>
+<p>Chúng tôi tin đây là hiện tượng tạm thời, và thế giới sẽ ngày càng nhận ra giá trị của nhà máy AI.</p>
+<p>Thay vì một trăm người mỗi người bỏ một giờ tự làm skill tạo slide, hãy tưởng tượng đội bạn sẽ tốt hơn bao nhiêu nếu hai người mỗi người bỏ hai mươi lăm giờ và mọi người khác không phải nghĩ đến chuyện này chút nào. Tổng thời gian chỉ bằng một nửa, nhưng nhà máy đã đi sâu năm mươi giờ trên đường cong học tập, trong khi mỗi agent cá nhân chỉ sâu một giờ.</p>
+<p>Có bao nhiêu agent cá nhân "sâu một giờ" bị bỏ rơi vì bị cho là chưa đủ tốt? Có một ngưỡng thời gian tối thiểu phải bỏ ra để thiết lập một quy trình trước khi nó thực sự hữu ích. Không có nhà máy, nhiều sáng kiến lẽ ra đã thành công có thể đã thất bại vì chúng chưa bao giờ thoát khỏi vùng "sở thích/dự án phụ".</p>
+<p>Có một đường cong học tập, và hầu hết những việc bạn muốn AI làm đều khả thi. Nhưng bạn cần đi xa hơn trên đường cong học tập so với mức hợp lý mà một cá nhân bỏ ra cho bất kỳ nhiệm vụ nào, chưa nói đến mọi nhiệm vụ ta muốn dùng AI. Nếu AI đủ giỏi tạo slide chỉ sau khi được bảo "làm cho tôi bộ slide", thì tất cả những điều này chẳng quan trọng. Nhưng thực tế ai cũng đã thử và biết những bộ slide đó chưa đủ tốt. Điều tương tự đúng với hầu hết các loại nhiệm vụ khác ta muốn AI làm. Đó là lý do nhà máy là tất yếu.</p>
+</section>
+<section id="the-simplest-possible-factory"><h2><span class="sec-num">4.6</span>Nhà máy đơn giản nhất có thể</h2>
+<p>Lý thuyết kinh tế thì hay, nhưng có thể bạn đang thắc mắc: "Làm sao để thực sự thiết lập một nhà máy?"</p>
+<p>Hãy nhớ, theo định nghĩa của chúng tôi, nhà máy là thứ <em>dùng chung</em>, nghĩa là nhiều người có thể dùng. Nó <em>cụ thể</em>, nghĩa là chỉ dành cho một số nhiệm vụ nhất định. Và nó <em>được giám sát</em>, nghĩa là một số người trong đội có thể đảm bảo chất lượng — và bảo trì, mở rộng nhà máy theo thời gian bằng cách xem nó chạy ra sao và sửa chỗ nó hỏng.</p>
+<p>Tiếp tục với ví dụ slide. Bạn không bắt buộc phải dùng Notion, nhưng một nhà máy đơn giản trong Notion trông như sau:</p>
+<ol>
+<li>Tạo một database trong Notion tên "Slide Decks".</li>
+<li>Tạo cột "status" với các giá trị: to-do, doing và done.</li>
+<li>Tạo một agent chạy mỗi khi có task mới với trạng thái "to-do". (Bạn có thể thiết lập trong Notion bằng Custom Agents, hoặc để Notion kích hoạt một agent bên ngoài chạy ở bất cứ đâu bạn muốn, qua webhook.)</li>
+<li>Khi được kích hoạt, agent trước tiên đánh dấu thẻ là "doing", rồi bắt tay làm slide. Làm xong, nó cập nhật thẻ với link tới bộ slide và kéo thẻ sang cột "done".</li>
+<li>Khi đã thử và thấy chạy được, chia sẻ quyền truy cập database Notion với những người khác trong đội. Bạn cũng có thể tạo một skill hoặc sửa system prompt toàn đội (đôi khi gọi là "custom instructions") để dặn agent của họ thêm một dòng vào database Slide Decks và đánh dấu "to-do" nếu người dùng yêu cầu làm slide.</li>
+<li>Theo dõi agent làm việc! Nếu nó mắc lỗi, cập nhật prompt sao cho nó ít có khả năng lặp lại lỗi đó.</li>
+</ol>
+<p>Đơn giản vậy thôi. Chỉ mất năm phút hoặc ít hơn để thiết lập, vậy mà nó đáp ứng mọi tiêu chí then chốt của một nhà máy: được xây để xử lý nhiệm vụ cụ thể; được dùng chung; và bạn có thể giám sát để đảm bảo công việc được làm đúng.</p>
+<p>Sẵn sàng nâng cấp phức tạp hơn chưa?</p>
+</section>
+</div>
+<div class="chapter" id="four-steps"><header class="ch-head"><div class="ch-num">Chương 5</div><h1>Bốn bước xây dựng một nhà máy</h1></header>
+<section id="notice"><h2><span class="sec-num">5.1</span>Nhận diện</h2>
+<p>Bước đầu tiên để xây nhà máy là nhận ra một kiểu công việc mà bạn nghi là nhà máy có thể xử lý tốt hơn cách đội bạn đang làm.</p>
+<p>Ứng viên tốt cho nhà máy thường có ít nhất vài đặc điểm sau:</p>
+<ul>
+<li>Lặp lại định kỳ.</li>
+<li>Có thể kiểm chứng.</li>
+<li>Ổn định theo thời gian, quy trình/yêu cầu tương đối cố định.</li>
+<li>Cần mức chất lượng trung bình, chuẩn mực — không phải sự sáng tạo đột phá ngoại lệ.</li>
+<li>Thuần túy là công việc tri thức kỹ thuật số (robot nằm ngoài phạm vi cuốn sách này).</li>
+<li>Cần truy cập vào một tập thông tin đã xác định.</li>
+<li>Sai sót không quá tốn kém, và/hoặc dễ phát hiện.</li>
+</ul>
+<p>Mục tiêu không phải là loại con người khỏi các quy trình này. Mà là nâng họ lên vị trí có trách nhiệm và quyền hạn đối với dây chuyền công việc thường nhật. Họ nên được tham vấn khi điều đó quan trọng nhất, và được trao quyền vận dụng sự sáng tạo, phán đoán trong hệ thống.</p>
+<p>Khi làm được điều này, bạn có thể xử lý khối lượng công việc gấp mười, có khi gấp trăm lần với cùng số người. Mỗi người trong đội sẽ có công việc quan trọng và thỏa mãn hơn nhiều.</p>
+<p>Để lấy cảm hứng, đây là một số nhà máy chúng tôi đã thiết lập hoặc thấy khách hàng thiết lập thành công:</p>
+<ul>
+<li>Trả lời email hỗ trợ khách hàng</li>
+<li>Kiểm tra chất lượng email newsletter</li>
+<li>Giữ các thư viện phần mềm phụ thuộc luôn cập nhật</li>
+<li>Sửa lỗi nhỏ</li>
+<li>Trả lời câu hỏi về dữ liệu</li>
+<li>Tạo video demo đơn giản</li>
+<li>Cập nhật dự án hằng tuần</li>
+<li>Chăm sóc sau bán hàng</li>
+<li>Xử lý và phân loại phản hồi sản phẩm</li>
+<li>Onboarding nhân viên mới</li>
+<li>Xử lý hóa đơn và chi phí</li>
+</ul>
+</section>
+<section id="plan"><h2><span class="sec-num">5.2</span>Lập kế hoạch</h2>
+<p>Khi đã có ý tưởng tốt cho nhà máy, bước tiếp theo là lập một kế hoạch đơn giản làm điểm khởi đầu. Bỏ một chút công sức suy nghĩ sẽ tiết kiệm nhiều thời gian về sau.</p>
+<p>Cách lập kế hoạch tốt nhất là làm cùng một agent cá nhân. Gửi cho nó link tới cuốn sách này, và trao đổi với nó về quy trình bạn muốn tự động hóa. Nhờ nó giúp thiết lập nhà máy thay bạn. Nếu dùng Notion, kết nối Notion MCP với agent của bạn rất dễ.</p>
+<p>Một lưu ý quan trọng: đừng thêm độ phức tạp quá nhanh. Đây là lỗi phổ biến mà cả con người lẫn LLM đều hăng hái mắc phải. (Công bằng mà nói, LLM có lẽ tệ hơn một chút.) Tốt hơn nhiều là bắt đầu với một nhà máy đơn giản, chạy nó, xem nó hỏng, rồi triển khai giải pháp cho những lỗi thực tế bạn quan sát được, thay vì bắt đầu với một nhà máy phức tạp chứa đầy các bản sửa phòng ngừa cho những thứ bạn tưởng tượng có thể hỏng. Sự thật là ai trong chúng ta cũng dự đoán kém việc nhà máy sẽ hỏng ra sao. Sao phải đoán khi bạn có thể biết chắc?</p>
+<p>Những quyết định quan trọng nhất khi lập kế hoạch lại là những quyết định cơ bản nhất. Nhà máy nên làm gì? Nó sẽ đặt ở đâu? Đầu vào, các giai đoạn của quy trình và đầu ra cuối cùng là gì? Agent của nhà máy cần những công cụ và quyền truy cập hệ thống nào để làm việc?</p>
+<p>Có nhiều cách thiết lập nhà máy, nhưng quyết định lớn nhất là làm hoàn toàn bằng code thô và database, hay dùng nền tảng có sẵn (hosted platform), hay kết hợp giữa hai cách.</p>
+<p>Cái hay của code là linh hoạt không giới hạn. Vấn đề là bạn phải xây gần như mọi thứ từ đầu. Hệ quả có thể từ "hơi phiền" đến "lỗ hổng bảo mật nghiêm trọng".</p>
+<p>Đó là lý do nhiều người chọn nền tảng có sẵn để chạy nhà máy và agent. Vấn đề là bạn thường phải hy sinh quá nhiều sự linh hoạt, nên giải pháp có sẵn hoặc A) không trụ được lâu, hoặc B) giới hạn tầm nhìn của bạn. Điều này đặc biệt đúng với các nền tảng chuyên ngành được thiết kế quanh một trường hợp sử dụng siêu cụ thể cho agent hay nhà máy.</p>
+<blockquote class="pull">
+<p>Vận hành nhà máy không có nghĩa là bạn phải thực hiện bước nào đáng sợ. Mỗi bước có thể và nên là bước nhỏ, tăng dần, một thử nghiệm với mức rủi ro phù hợp.</p>
+</blockquote>
+<p>Giải pháp tốt nhất là cách tiếp cận lai: dùng một nền tảng dễ uốn nắn như Notion làm hệ thống ngữ cảnh cho nhà máy (ví dụ để lưu các task và trạng thái, sản phẩm đầu ra, lịch sử chạy, prompt, eval, v.v.). Nó có thể biến hóa theo bất kỳ hình dạng nào bạn cần. Rồi bạn có thể chạy bản thân các agent ở bất cứ đâu bạn muốn. Bạn có thể dùng Notion custom agents, Claude Managed Agents, OpenAI Agents API, hoặc một giải pháp hoàn toàn tự làm.</p>
+<p>Điều quan trọng là bắt đầu, thử, và xem nó có hợp với bạn không. Bạn sẽ sớm tìm ra mô hình phù hợp với nhu cầu. Và đến lúc đó, bạn sẽ tăng tốc, liên tục xây nhà máy. Bạn thậm chí có thể tạo một "nhà máy sản xuất nhà máy" giúp dễ dàng thiết lập nhà máy đúng như ý muốn!</p>
+</section>
+<section id="run"><h2><span class="sec-num">5.3</span>Vận hành</h2>
+<p>Thật đáng sợ khi giao cho nhà máy trách nhiệm với thứ gì đó quan trọng khi bạn chưa từng thấy bằng chứng nào cho thấy nó làm được việc. Điều này là hợp lý! Hãy vận hành nhà máy từng bước — bắt đầu nhỏ và ít rủi ro, rồi dần giao trách nhiệm lớn hơn khi nó trở nên đáng tin hơn.</p>
+<p>Vận hành nhà máy không có nghĩa là bạn phải thực hiện bước nào đáng sợ. Mỗi bước có thể và nên là bước nhỏ, tăng dần, một thử nghiệm với mức rủi ro phù hợp.</p>
+<p>Đây là vài cách để làm điều đó. Bắt đầu với chạy thử ngầm (shadow run). Đừng yêu cầu nhà máy làm bất cứ điều gì tác động đến thế giới thực. Ví dụ, thay vì gửi email, chỉ cho nó soạn nháp. Thay vì sửa mô tả deal trong CRM, để nhà máy cho bạn biết nó sẽ viết gì. Chạy thử ngầm cho bạn biết AI <em>sẽ</em> làm gì, thay vì để AI thực sự làm. Chúng không thể thiếu khi bạn muốn AI thực hiện những hành động mà sai sót có thể gây hậu quả tốn kém.</p>
+<p>Một cách khác để quản lý rủi ro là kiểm soát chặt khối lượng. Ví dụ, nếu bạn xây nhà máy trả lời email khách hàng và mỗi ngày nhận 1 triệu email, hãy cân nhắc không cho nhà máy soạn trả lời cho từng email ngay lập tức. Thay vào đó, bắt đầu với một mẫu rất nhỏ. Hoặc, nếu muốn đơn giản hơn nữa, chỉ cần copy-paste email vào một thẻ task mới và kích hoạt agent thủ công. Hoặc tạo một bộ eval gồm vài chục email thử nghiệm! Không cần mở rộng lên một trăm phần trăm ngay ngày đầu.</p>
+<p>Khi nhà máy tốt dần lên, bạn có thể tăng dần khối lượng và cho phép nó thực hiện những hành động có hệ quả.</p>
+</section>
+<section id="improve"><h2><span class="sec-num">5.4</span>Cải tiến</h2>
+<p>Khi quan sát nhà máy chạy, bạn sẽ thấy những điều muốn cải thiện. Lúc này, bạn có thể cập nhật prompt của agent. Ví dụ, có thể nhà máy slide đang đặt tiêu đề quá dài.</p>
+<p>Với thay đổi đơn giản, sửa trực tiếp prompt là được, nhưng đến một lúc bạn sẽ muốn có cách lưu các phiên bản prompt cũ phòng khi muốn quay lại. Có lẽ bạn cũng muốn có cách chạy thử prompt mới để chắc chắn nó hoạt động trước khi chuyển cả đội sang dùng.</p>
+<p>Nếu muốn bài bản, bạn có thể dùng hệ thống kiểm soát phiên bản chính thức như Git, định nghĩa agent bằng code, và thiết lập môi trường development hoặc staging để thử thay đổi trước khi triển khai. Theo kinh nghiệm của chúng tôi, với hầu hết nhà máy, việc này là quá mức cần thiết; bạn cũng có thể giải quyết việc quản lý phiên bản prompt bằng thứ đơn giản như một database Prompt Versions.</p>
+<p>Khi phức tạp hơn, nhà máy slide của chúng ta có thể có ba giai đoạn: nghiên cứu, viết và thiết kế. Bạn có thể tạo một database cho prompt với cột "status" có giá trị testing, production hoặc retired. Thêm một cột "process step" có giá trị research, writing hoặc design. Rồi chỉ cần dặn agent rằng khi được kích hoạt bởi task mới, hoặc dùng prompt được chỉ định trong task đó (nếu có), hoặc dùng prompt có "status" là "production".</p>
+<p>Đây là cách đơn giản để thử các phiên bản prompt khác nhau. Nhưng làm sao biết prompt mới thực sự tốt hơn prompt cũ?</p>
+<p>Bạn có thể thử thủ công bằng cách giao cho nó nhiều task khác nhau. Nhưng như vậy bạn phải nhớ những task nào bạn nghĩ agent cần làm tốt. Điều này khó nhớ, nên hầu hết mọi người chỉ thử hành vi mới mà họ đang nhắm tới. Ví dụ, nếu muốn đảm bảo tiêu đề slide không quá dài, bạn sẽ đưa nó task gần nhất mà nó làm hỏng và xem tiêu đề để biết thay đổi đã sửa được chưa.</p>
+<p>Vấn đề là đôi khi thay đổi prompt gây ra hậu quả ngoài ý muốn ở các phần khác của hệ thống. Trong khi bạn chú ý độ dài tiêu đề, AI có thể cũng bắt đầu rút ngắn đủ loại nội dung khác mà bạn thực ra không muốn rút ngắn.</p>
+<p>Cách dễ nhất và vững chắc nhất để xử lý những vấn đề này là đơn giản viết ra những task bạn muốn AI làm xuất sắc — và tiêu chí bạn sẽ dùng để đánh giá kết quả. Ví dụ, bạn có thể có danh sách các loại slide khác nhau muốn AI làm và danh sách mọi điều bạn muốn đúng với từng loại (độ dài tiêu đề, giọng điệu, v.v.). Đôi khi AI, hoặc thậm chí code tĩnh, có thể là người chấm tốt. Lúc khác, bạn sẽ muốn một người trong đội xem qua.</p>
+<p>Trong giới AI, danh sách task và tiêu chí đánh giá này được gọi là "eval". Các phòng nghiên cứu AI lớn dùng nó để đánh giá các mô hình mới nhất, và bạn cũng làm được. Nó dễ hơn bạn tưởng nhiều.</p>
+</section>
+</div>
+<div class="chapter" id="conclusion"><header class="ch-head"><div class="ch-num">Chương 6</div><h1>Lời kết</h1></header>
+<section id="the-shape-that-never-changes"><h2><span class="sec-num">6.1</span>Hình hài không bao giờ thay đổi</h2>
+<p>William Gibson từng nói: "Tương lai đã ở đây rồi. Chỉ là nó chưa được phân bố đồng đều." Bạn vừa đọc khoảng mười nghìn chữ về việc bản chất công việc đang thay đổi ra sao. Có lẽ đó là một cái nhìn hé vào tương lai. Nhưng nghịch lý thay, điều quan trọng nhất cần nhớ khi nghĩ về những gì sắp tới là có rất nhiều thứ sẽ không bao giờ thay đổi.</p>
+<p>Con người vẫn là con người. Chúng ta muốn mình có ích. Chúng ta muốn giải quyết vấn đề. Chúng ta muốn đạt đến sự tinh thông, mỗi người theo cách riêng. Chúng ta muốn tiến nhanh, vui vẻ và sáng tạo. Thường thì chúng ta muốn đội mình chiến thắng. Đôi khi, điều đó nghĩa là phải làm những việc tẻ nhạt. Nói chung, nó nghĩa là chúng ta sẽ làm bất cứ điều gì cần thiết.</p>
+<p>Không điều gì trong số này thay đổi vì AI.</p>
+</section>
+</div>
+</main>
+</div>
+<footer>Bản dịch tiếng Việt từ bài viết gốc của Notion Labs, Inc. Ảnh minh họa tải trực tiếp từ notion.com.</footer>
+<button class="menu-btn" type="button">Mục lục</button>
+<script>
+const nav=document.querySelector('nav.side'),btn=document.querySelector('.menu-btn');
+btn.addEventListener('click',()=>{nav.classList.toggle('open');btn.textContent=nav.classList.contains('open')?'Đóng':'Mục lục'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.textContent='Mục lục'}));
+const links=[...nav.querySelectorAll('a')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);a&&a.classList.add('active')}})},{rootMargin:'0px 0px -75% 0px'});
+document.querySelectorAll('section[id],.chapter[id]').forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
